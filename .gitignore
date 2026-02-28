@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Manim render output
+media/
